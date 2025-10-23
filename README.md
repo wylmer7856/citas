@@ -776,46 +776,4 @@ tail -f storage/logs/laravel.log
 # Probar en dispositivo físico (no simulador)
 ```
 
-## 📞 Soporte
-
-### Documentación Adicional
-- **API Documentation**: Endpoints detallados en `/docs`
-- **Database Schema**: Estructura completa en `/database`
-- **Email Templates**: Plantillas en `/resources/views/emails`
-- **Mobile Components**: Componentes en `/src/components`
-
-### Contacto
-Para soporte técnico o consultas sobre el sistema:
-- **Email**: soporte@citaseps.com
-- **Documentación**: Este README.md
-- **Issues**: Usar el sistema de issues del repositorio
-
-### Contribuciones
-Para contribuir al proyecto:
-1. Fork del repositorio
-2. Crear rama para nueva funcionalidad
-3. Implementar cambios
-4. Crear Pull Request
-5. Revisión y merge
-
----
-
-## 🎉 ¡Sistema Completo Implementado!
-
-**SisCitas** es un sistema completo de gestión de citas médicas que incluye:
-
-- ✅ **Backend robusto** con Laravel 12
-- ✅ **App móvil profesional** con React Native
-- ✅ **Sistema de notificaciones** completo
-- ✅ **Correos electrónicos** profesionales
-- ✅ **Recuperación de contraseña** segura
-- ✅ **Especialidades médicas** predefinidas
-- ✅ **Validaciones robustas** del sistema
-- ✅ **Seguridad implementada** en todas las capas
-- ✅ **Documentación completa** y detallada
-
-**¡El sistema está listo para producción!** 🚀
-
----
-
-*Desarrollado con ❤️ para mejorar la gestión de citas médicas*
+# Wilmer Morales 
