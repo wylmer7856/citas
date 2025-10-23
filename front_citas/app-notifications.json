@@ -1,0 +1,124 @@
+{
+  "expo": {
+    "name": "SaludPlus EPS",
+    "slug": "saludplus-eps",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2196F3"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.saludpluseps.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2196F3"
+      },
+      "package": "com.saludpluseps.app",
+      "permissions": [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2196F3",
+          "defaultChannel": "default",
+          "sounds": [
+            "./assets/sounds/success.wav",
+            "./assets/sounds/warning.wav",
+            "./assets/sounds/reminder.wav",
+            "./assets/sounds/security.wav"
+          ]
+        }
+      ],
+      [
+        "expo-device",
+        {}
+      ]
+    ],
+    "notification": {
+      "icon": "./assets/notification-icon.png",
+      "color": "#2196F3",
+      "androidMode": "default",
+      "androidCollapsedTitle": "SaludPlus EPS"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "tu-project-id-aqui"
+      },
+      "apiUrl": "http://192.168.0.4:8000/api",
+      "appName": "SaludPlus EPS",
+      "appVersion": "1.0.0",
+      "environment": "development",
+      "notificationConfig": {
+        "expoProjectId": "tu-project-id-aqui",
+        "pushApiUrl": "https://exp.host/--/api/v2/push/send",
+        "defaultChannel": "default",
+        "channels": {
+          "default": {
+            "name": "General",
+            "description": "Notificaciones generales de la aplicación",
+            "importance": "high",
+            "sound": "default"
+          },
+          "cita_confirmed": {
+            "name": "Citas Confirmadas",
+            "description": "Notificaciones de citas confirmadas",
+            "importance": "high",
+            "sound": "success.wav"
+          },
+          "cita_cancelled": {
+            "name": "Citas Canceladas",
+            "description": "Notificaciones de citas canceladas",
+            "importance": "high",
+            "sound": "warning.wav"
+          },
+          "cita_reminder": {
+            "name": "Recordatorios de Citas",
+            "description": "Recordatorios de citas próximas",
+            "importance": "normal",
+            "sound": "reminder.wav"
+          },
+          "password_recovery": {
+            "name": "Recuperación de Contraseña",
+            "description": "Códigos de recuperación de contraseña",
+            "importance": "high",
+            "sound": "security.wav"
+          }
+        }
+      },
+      "emailConfig": {
+        "templates": {
+          "welcome": "welcome-professional",
+          "cita_created": "appointment-confirmation",
+          "cita_accepted": "appointment-confirmed-professional",
+          "cita_rejected": "appointment-status-update",
+          "cita_modified": "appointment-status-update",
+          "cita_cancelled": "appointment-cancelled-professional",
+          "cita_reminder": "appointment-reminder-professional",
+          "password_recovery": "password-recovery-professional"
+        }
+      }
+    }
+  }
+}
+
+
+

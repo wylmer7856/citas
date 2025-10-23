@@ -1,0 +1,407 @@
+{
+  "expo": {
+    "name": "SaludPlus EPS",
+    "slug": "saludplus-eps",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2E7D32"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.saludplus.eps",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Esta aplicación necesita acceso a la cámara para escanear documentos médicos.",
+        "NSPhotoLibraryUsageDescription": "Esta aplicación necesita acceso a la galería para seleccionar documentos médicos.",
+        "NSMicrophoneUsageDescription": "Esta aplicación necesita acceso al micrófono para grabaciones de voz en consultas virtuales.",
+        "NSLocationWhenInUseUsageDescription": "Esta aplicación necesita acceso a la ubicación para encontrar centros médicos cercanos.",
+        "NSContactsUsageDescription": "Esta aplicación necesita acceso a los contactos para compartir información médica de emergencia.",
+        "NSHealthShareUsageDescription": "Esta aplicación necesita acceso a los datos de salud para sincronizar información médica.",
+        "NSHealthUpdateUsageDescription": "Esta aplicación necesita acceso para actualizar datos de salud.",
+        "NSMotionUsageDescription": "Esta aplicación necesita acceso al movimiento para monitorear actividad física.",
+        "NSFaceIDUsageDescription": "Esta aplicación usa Face ID para autenticación segura.",
+        "NSTouchIDUsageDescription": "Esta aplicación usa Touch ID para autenticación segura.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSExceptionDomains": {
+            "localhost": {
+              "NSExceptionAllowsInsecureHTTPLoads": true
+            }
+          }
+        }
+      },
+      "associatedDomains": [
+        "applinks:saludplus-eps.com"
+      ],
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2E7D32"
+      },
+      "package": "com.saludplus.eps",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.READ_CONTACTS",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "saludplus-eps.com"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ],
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2E7D32",
+          "defaultChannel": "default",
+          "sounds": [
+            "./assets/sounds/notification.wav",
+            "./assets/sounds/success.wav",
+            "./assets/sounds/warning.wav",
+            "./assets/sounds/reminder.wav",
+            "./assets/sounds/security.wav"
+          ]
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Esta aplicación necesita acceso a la ubicación para encontrar centros médicos cercanos."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Esta aplicación necesita acceso a la cámara para escanear documentos médicos."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Esta aplicación necesita acceso a la galería para seleccionar documentos médicos.",
+          "savePhotosPermission": "Esta aplicación necesita acceso para guardar documentos médicos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Esta aplicación necesita acceso a los contactos para compartir información médica de emergencia."
+        }
+      ],
+      [
+        "expo-device",
+        {
+          "deviceId": true
+        }
+      ],
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": "Esta aplicación usa Face ID para autenticación segura.",
+          "touchIDPermission": "Esta aplicación usa Touch ID para autenticación segura."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Esta aplicación usa Face ID para autenticación segura.",
+          "touchIDPermission": "Esta aplicación usa Touch ID para autenticación segura."
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true
+        }
+      ],
+      [
+        "expo-file-system",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-sharing",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-print",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Esta aplicación necesita acceso a la galería para seleccionar imágenes médicas.",
+          "cameraPermission": "Esta aplicación necesita acceso a la cámara para tomar fotos médicas."
+        }
+      ],
+      [
+        "expo-barcode-scanner",
+        {
+          "cameraPermission": "Esta aplicación necesita acceso a la cámara para escanear códigos de barras médicos."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Esta aplicación necesita acceso al movimiento para monitorear actividad física."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Esta aplicación necesita acceso al calendario para sincronizar citas médicas.",
+          "remindersPermission": "Esta aplicación necesita acceso a los recordatorios para notificar citas médicas."
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/Roboto-Regular.ttf",
+            "./assets/fonts/Roboto-Bold.ttf",
+            "./assets/fonts/Roboto-Medium.ttf"
+          ]
+        }
+      ],
+      [
+        "expo-linear-gradient",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Esta aplicación necesita acceso al micrófono para grabaciones de voz en consultas virtuales."
+        }
+      ],
+      [
+        "expo-speech",
+        {
+          "microphonePermission": "Esta aplicación necesita acceso al micrófono para comandos de voz."
+        }
+      ],
+      [
+        "expo-haptics",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-screen-orientation",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-status-bar",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "isAccessible": true
+        }
+      ],
+      [
+        "expo-updates",
+        {
+          "enabled": true,
+          "checkAutomatically": "ON_LOAD",
+          "fallbackToCacheTimeout": 30000
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0",
+            "minSdkVersion": 21,
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "proguardMinifyEnabled": true
+          },
+          "ios": {
+            "deploymentTarget": "13.0"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "tu-project-id-aqui"
+      },
+      "apiUrl": "http://192.168.0.4:8000/api",
+      "appName": "SaludPlus EPS",
+      "appVersion": "1.0.0",
+      "environment": "production",
+      "notificationConfig": {
+        "expoProjectId": "tu-project-id-aqui",
+        "pushApiUrl": "https://exp.host/--/api/v2/push/send",
+        "defaultChannel": "default",
+        "channels": {
+          "default": {
+            "name": "General",
+            "description": "Notificaciones generales de la aplicación",
+            "importance": "high",
+            "sound": "default"
+          },
+          "cita_confirmed": {
+            "name": "Citas Confirmadas",
+            "description": "Notificaciones de citas confirmadas",
+            "importance": "high",
+            "sound": "success.wav"
+          },
+          "cita_cancelled": {
+            "name": "Citas Canceladas",
+            "description": "Notificaciones de citas canceladas",
+            "importance": "high",
+            "sound": "warning.wav"
+          },
+          "cita_reminder": {
+            "name": "Recordatorios de Citas",
+            "description": "Recordatorios de citas próximas",
+            "importance": "normal",
+            "sound": "reminder.wav"
+          },
+          "security": {
+            "name": "Seguridad",
+            "description": "Notificaciones de seguridad y autenticación",
+            "importance": "high",
+            "sound": "security.wav"
+          }
+        }
+      },
+      "emailConfig": {
+        "defaultFromName": "SaludPlus EPS",
+        "defaultFromEmail": "noreply@saludplus-eps.com",
+        "templates": {
+          "welcome": "welcome",
+          "cita_created": "cita_created",
+          "cita_accepted": "cita_accepted",
+          "cita_rejected": "cita_rejected",
+          "cita_modified": "cita_modified",
+          "cita_cancelled": "cita_cancelled",
+          "cita_reminder": "cita_reminder",
+          "password_recovery": "password_recovery",
+          "monthly_summary": "monthly_summary"
+        }
+      },
+      "theme": {
+        "primaryColor": "#2E7D32",
+        "secondaryColor": "#4CAF50",
+        "accentColor": "#8BC34A",
+        "errorColor": "#F44336",
+        "warningColor": "#FF9800",
+        "infoColor": "#2196F3",
+        "successColor": "#4CAF50",
+        "backgroundColor": "#FFFFFF",
+        "surfaceColor": "#F5F5F5",
+        "textColor": "#212121",
+        "textSecondaryColor": "#757575"
+      }
+    },
+    "owner": "saludplus-eps",
+    "privacy": "public",
+    "githubUrl": "https://github.com/saludplus-eps/app",
+    "description": "Sistema de gestión médica profesional para EPS - SaludPlus",
+    "keywords": [
+      "salud",
+      "medicina",
+      "eps",
+      "citas",
+      "médico",
+      "paciente",
+      "hospital",
+      "clínica",
+      "saludplus"
+    ],
+    "primaryLanguage": "es",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "orientation": "portrait",
+    "backgroundColor": "#2E7D32",
+    "theme": {
+      "dark": {
+        "primaryColor": "#4CAF50",
+        "backgroundColor": "#121212",
+        "surfaceColor": "#1E1E1E",
+        "textColor": "#FFFFFF",
+        "textSecondaryColor": "#B0B0B0"
+      },
+      "light": {
+        "primaryColor": "#2E7D32",
+        "backgroundColor": "#FFFFFF",
+        "surfaceColor": "#F5F5F5",
+        "textColor": "#212121",
+        "textSecondaryColor": "#757575"
+      }
+    }
+  }
+}
+
+

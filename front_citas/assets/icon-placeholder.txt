@@ -1,0 +1,23 @@
+# Icono simple para la app
+# Este es un placeholder - en producción deberías usar un icono real
+# Para crear un icono real, puedes usar herramientas como:
+# - Figma
+# - Canva
+# - Adobe Illustrator
+# - O cualquier generador de iconos online
+
+# El icono debe ser:
+# - 1024x1024 píxeles para el icono principal
+# - Formato PNG con fondo transparente
+# - Diseño simple y reconocible
+# - Colores que contrasten bien
+
+# Para este proyecto médico, sugiere usar:
+# - Un ícono de cruz médica
+# - Un ícono de hospital
+# - Un ícono de corazón con estetoscopio
+# - Colores azul y blanco (profesional médico)
+
+
+
+

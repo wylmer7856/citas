@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "AppCitas",
+    "slug": "AppClub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/logo-clinica.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./src/assets/logo-clinica.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "useNextNotificationsApi": true,
+      "intentFilters": [],
+      "permissions": [],
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/logo-clinica.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.wymer.AppClub"
+    },
+    "web": {
+      "favicon": "./src/assets/logo-clinica.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "51e91b85-849a-47d4-9e9d-c6cb7c53692d"
+      }
+    }
+  }
+}
